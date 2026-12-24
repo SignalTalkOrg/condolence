@@ -13,8 +13,8 @@
    ===================================================================== */
 
 export const CONFIG = {
-  supabaseUrl:     "https://YOUR-PROJECT-ID.supabase.co",
-  supabaseAnonKey: "YOUR-ANON-PUBLIC-KEY",
+  supabaseUrl:     "https://zuzjovrcmoiqtgjxmaer.supabase.co",
+  supabaseAnonKey: "sb_publishable_1d2IZ8xmL5ms_tVE93Gp2Q_E0OR0j5f",
 
   // --- People ---
   deceased_name:  "[Full name of the person who passed]",
