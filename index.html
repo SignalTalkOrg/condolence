@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- ============ EDIT THESE FOR THE WHATSAPP PREVIEW ============
+     WhatsApp reads these tags directly (it does not run JavaScript),
+     so type the real name and your GitHub Pages address here.     -->
+<title>In Memory of [Name of the person who passed]</title>
+<meta name="description" content="Sign the condolence card for [Group member] and family.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="In Memory of [Name of the person who passed]">
+<meta property="og:description" content="Sign the condolence card for [Group member] and family.">
+<meta property="og:image" content="https://signaltalkorg.github.io/condolence/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://signaltalkorg.github.io/condolence/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://signaltalkorg.github.io/condolence/og-image.jpg">
+<!-- ============================================================ -->
+
+<meta name="theme-color" content="#18223a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+  /* ---------- Palettes (choose with "palette" in CONFIG or Supabase) ---------- */
+  :root, [data-palette="ivory"] {     /* Ivory & Gold */
+    --paper:#faf6ee; --panel:#fffdf8; --ink:#2e2a26; --soft:#6f655a;
+    --accent:#a9894e; --rule:#d9ccb2; --field:#ffffff; --btn-ink:#ffffff;
+  }
+  [data-palette="sage"] {             /* Sage & Cream */
+    --paper:#f3f5ef; --panel:#fbfcf8; --ink:#2c332b; --soft:#626c5c;
+    --accent:#6f8560; --rule:#d3dccb; --field:#ffffff; --btn-ink:#ffffff;
+  }
+  [data-palette="lavender"] {         /* Lavender & Silver */
+    --paper:#f6f2f7; --panel:#fdfbfe; --ink:#2f2a33; --soft:#6a6173;
+    --accent:#83699a; --rule:#ddd2e4; --field:#ffffff; --btn-ink:#ffffff;
+  }
+  [data-palette="rose"] {             /* Dusty Rose */
+    --paper:#fbf3f1; --panel:#fffaf9; --ink:#3a2c2b; --soft:#76615f;
+    --accent:#a8736b; --rule:#ead6d2; --field:#ffffff; --btn-ink:#ffffff;
+  }
+  [data-palette="sky"] {              /* White & Soft Blue */
+    --paper:#f4f7fb; --panel:#ffffff; --ink:#1f2a37; --soft:#596779;
+    --accent:#476a90; --rule:#d3deea; --field:#ffffff; --btn-ink:#ffffff;
+  }
+  [data-palette="navy"] {             /* Navy & Gold */
+    --paper:#18223a; --panel:#1f2b47; --ink:#f4f1ea; --soft:#b9bfcc;
+    --accent:#d2b97f; --rule:#3a4868; --field:#1a2540; --btn-ink:#18223a;
+  }
+  [data-palette="burgundy"] {         /* Burgundy & Gold */
+    --paper:#3a1d24; --panel:#46252d; --ink:#f6eee9; --soft:#d4bfc0;
+    --accent:#d8b27a; --rule:#5e3640; --field:#3f2128; --btn-ink:#3a1d24;
+  }
+  [data-palette="charcoal"] {         /* Charcoal & Silver */
+    --paper:#232323; --panel:#2d2d2d; --ink:#f2f0ec; --soft:#bdb8b0;
+    --accent:#c9c3b8; --rule:#444444; --field:#262626; --btn-ink:#232323;
+  }
+
+  * { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"EB Garamond", Georgia, serif; font-size:18px; line-height:1.55;
+  }
+  .wrap { max-width:560px; margin:0 auto; padding:20px 18px 48px; }
+
+  /* ---------- Type system ---------- */
+  .script  { font-family:"Pinyon Script", cursive; font-weight:400; color:var(--accent); }
+  .display { font-family:"Cormorant Garamond", Georgia, serif; font-weight:600; letter-spacing:.01em; }
+  .caps    { font-family:"Cormorant Garamond", Georgia, serif; font-weight:600;
+             text-transform:uppercase; letter-spacing:.16em; font-size:13px; color:var(--soft); }
+  .ital    { font-style:italic; }
+
+  .ornament { display:flex; align-items:center; justify-content:center; gap:12px; margin:18px auto; color:var(--accent); }
+  .ornament::before, .ornament::after { content:""; height:1px; width:72px; background:currentColor; opacity:.8; }
+  .ornament span { width:7px; height:7px; background:currentColor; transform:rotate(45deg); }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    position:relative; text-align:center; padding:44px 26px 40px;
+    border:1px solid var(--accent); outline:1px solid var(--accent); outline-offset:-9px;
+    background:var(--panel);
+  }
+  .cover .script { font-size:46px; line-height:1.1; margin:0; }
+  /* Photo frame wraps the photo at its own aspect ratio (portrait, square or landscape) */
+  .photo {
+    display:table; margin:24px auto 6px; padding:5px; border-radius:3px;
+    border:1px solid var(--accent); background:var(--paper); line-height:0;
+  }
+  .photo img {
+    display:block; width:auto; height:auto; max-width:min(260px, 72vw); max-height:260px;
+    min-width:120px; min-height:120px; object-fit:contain; border-radius:1px;
+  }
+  .emblem { display:block; width:168px; height:202px; color:var(--accent); }
+  .name { font-size:34px; line-height:1.15; margin:22px 0 4px; }
+  .dates { font-family:"Cormorant Garamond", serif; font-size:19px; color:var(--soft); letter-spacing:.08em; }
+  .relation { font-style:italic; color:var(--soft); margin-top:4px; }
+  .verse { font-family:"Cormorant Garamond", serif; font-style:italic; font-size:20px; line-height:1.45; margin:0 auto; max-width:24em; }
+  .verse-src { margin-top:8px; }
+
+  /* ---------- Sections ---------- */
+  section { margin-top:34px; }
+  .tribute { text-align:left; padding:0 4px; }
+  .tribute .dear { font-family:"Cormorant Garamond", serif; font-size:26px; font-weight:500; margin:0 0 10px; }
+  .tribute p { margin:0 0 12px; }
+  .tribute .from { font-style:italic; color:var(--soft); }
+
+  h2 { text-align:center; font-size:28px; margin:0; }
+  .sub { text-align:center; margin:4px 0 0; }
+
+  /* ---------- Form ---------- */
+  form { margin-top:18px; background:var(--panel); border:1px solid var(--rule); border-radius:14px; padding:20px 18px; }
+  label { display:block; margin:0 0 6px; }
+  input, textarea {
+    width:100%; font:inherit; font-size:17px; color:var(--ink); background:var(--field);
+    border:1px solid var(--rule); border-radius:10px; padding:12px 14px; outline:none;
+  }
+  input:focus, textarea:focus { border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+  textarea { min-height:132px; resize:vertical; line-height:1.5; }
+  .field { margin-bottom:16px; }
+  .signby { margin-top:10px; color:var(--accent); }
+  .count { text-align:right; font-size:14px; color:var(--soft); margin-top:4px; }
+  .btn {
+    display:block; width:100%; border:0; border-radius:999px; padding:14px 18px; cursor:pointer;
+    font-family:"Cormorant Garamond", serif; font-weight:600; font-size:19px; letter-spacing:.06em;
+    background:var(--accent); color:var(--btn-ink);
+  }
+  .btn:disabled { opacity:.55; cursor:default; }
+  .btn.ghost { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .status { min-height:1.4em; text-align:center; margin:12px 0 0; font-style:italic; color:var(--soft); }
+
+  /* ---------- Messages ---------- */
+  .msgs { list-style:none; margin:18px 0 0; padding:0; }
+  .msg { background:var(--panel); border:1px solid var(--rule); border-radius:14px; padding:18px 18px 14px; margin-bottom:12px; }
+  .msg p { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+  .msg .sig { font-family:"Pinyon Script", cursive; color:var(--accent); font-size:27px; line-height:1.2; margin-top:10px; text-align:right; overflow-wrap:anywhere; }
+  .msg.new { animation:fade .6s ease; }
+  @keyframes fade { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+  .empty { text-align:center; font-style:italic; color:var(--soft); padding:18px 0; }
+
+  .download { margin-top:28px; }
+  .hint { text-align:center; font-size:14px; color:var(--soft); margin:8px 0 0; }
+  footer { text-align:center; margin-top:40px; }
+  .setup-note { background:#fff3cd; color:#5c4400; border-radius:10px; padding:10px 14px; font-size:15px; margin-bottom:16px; }
+
+  /* ================= PDF / PRINT LAYOUT =================
+     A 9:16 page sized for phone screens (4.5in x 8in).     */
+  #print { display:none; }
+  @page { size:4.5in 8in; margin:0.55in 0.45in 0.6in; background:var(--paper, #faf6ee); }
+  @page { @bottom-center { content:counter(page); font-family:"Cormorant Garamond", serif; font-size:9pt; color:#a9894e; } }
+  @page :first { @bottom-center { content:none; } }
+
+  @media print {
+    html, body { background:var(--paper) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    body { font-size:10.5pt; line-height:1.5; }
+    .screen { display:none !important; }
+    #print { display:block; }
+    .pg { height:6.85in; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; break-after:page; }
+    .pg-cover { border:0.75pt solid var(--accent); outline:0.75pt solid var(--accent); outline-offset:-6pt; padding:0 0.3in; }
+    .pg-cover .script { font-size:30pt; line-height:1.1; margin:0; }
+    .pg-cover .photo { margin:16pt auto 4pt; padding:4pt; }
+    .pg-cover .emblem { width:1.45in; height:1.75in; }
+    .pg-cover .photo img { max-width:2.4in; max-height:1.9in; min-width:0.9in; min-height:0.9in; }
+    .pg-cover .name { font-size:22pt; margin:14pt 0 2pt; }
+    .pg-cover .dates { font-size:12pt; }
+    .pg-cover .verse { font-size:12.5pt; margin-top:4pt; }
+    .pg-cover .ornament { margin:12pt auto; }
+    .pg-cover .ornament::before, .pg-cover .ornament::after { width:48pt; }
+    .pg-tribute { text-align:left; align-items:stretch; padding:0 0.1in; }
+    .pg-tribute .dear { font-family:"Cormorant Garamond", serif; font-size:18pt; font-weight:500; margin:0 0 10pt; }
+    .pg-tribute p { margin:0 0 9pt; }
+    .p-head { text-align:center; margin:0 0 14pt; }
+    .p-head h2 { font-size:19pt; }
+    .p-msg { break-inside:avoid; padding:11pt 2pt 10pt; border-top:0.5pt solid var(--rule); }
+    .p-msg:first-of-type { border-top:0; }
+    .p-msg p { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; }
+    .p-msg .sig { font-family:"Pinyon Script", cursive; color:var(--accent); font-size:17pt; line-height:1.2; text-align:right; margin-top:4pt; }
+    .pg-close { break-before:page; break-after:auto; }
+    .pg-close .script { font-size:24pt; }
+    .pg-close .group { font-family:"Cormorant Garamond", serif; font-size:17pt; font-weight:600; margin-top:6pt; }
+  }
+</style>
+</head>
+<body>
+
+<div class="screen">
+  <div class="wrap">
+    <div class="setup-note" id="setupNote" hidden>
+      Setup needed: add your Supabase URL and anon key in config.js.
+    </div>
+
+    <header class="cover">
+      <p class="script">In Loving Memory</p>
+      <div class="photo" data-photo hidden><img alt=""><svg class="emblem" aria-hidden="true"></svg></div>
+      <h1 class="name display" data-f="deceased_name"></h1>
+      <div class="dates" data-f="dates"></div>
+      <div class="relation" data-f="relation"></div>
+      <div class="ornament"><span></span></div>
+      <p class="verse" data-f="verse"></p>
+      <div class="caps verse-src" data-f="verse_source"></div>
+    </header>
+
+    <section class="tribute">
+      <p class="dear">Dear <span data-f="recipient_name"></span>,</p>
+      <p data-f="tribute"></p>
+      <p class="from">With love, <span data-f="group_name"></span></p>
+    </section>
+
+    <section id="sign">
+      <h2 class="display">Sign the Card</h2>
+      <p class="sub ital">A few words of comfort for <span data-f="recipient_name"></span> and family</p>
+      <p class="sub caps signby">Please sign by <span data-f="sign_by"></span></p>
+      <form id="form" autocomplete="on">
+        <div class="field">
+          <label class="caps" for="name">Your name</label>
+          <input id="name" name="name" maxlength="80" required placeholder="e.g. Aminata Kamara">
+        </div>
+        <div class="field">
+          <label class="caps" for="message">Your message</label>
+          <textarea id="message" name="message" maxlength="500" required placeholder="Share a short message of sympathy…"></textarea>
+          <div class="count"><span id="count">0</span> / 500</div>
+        </div>
+        <button class="btn" id="submit" type="submit">Sign the Card</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="display">Messages of Sympathy</h2>
+      <p class="sub caps" id="total"></p>
+      <ul class="msgs" id="msgs"></ul>
+      <p class="empty" id="empty" hidden>Be the first to sign the card.</p>
+    </section>
+
+    <div class="download">
+      <button class="btn ghost" id="pdf" type="button">Download the Card (PDF)</button>
+      <p class="hint">Choose “Save as PDF”. Best results in Chrome.</p>
+    </div>
+
+    <footer>
+      <div class="ornament"><span></span></div>
+      <div class="caps">With deepest sympathy from</div>
+      <div class="display" style="font-size:22px;margin-top:4px" data-f="group_name"></div>
+    </footer>
+  </div>
+</div>
+
+<!-- PDF layout: filled in by the script -->
+<div id="print">
+  <div class="pg pg-cover">
+    <p class="script">In Loving Memory</p>
+    <div class="photo" data-photo hidden><img alt=""><svg class="emblem" aria-hidden="true"></svg></div>
+    <div class="name display" data-f="deceased_name"></div>
+    <div class="dates" data-f="dates"></div>
+    <div class="relation" data-f="relation"></div>
+    <div class="ornament"><span></span></div>
+    <p class="verse" data-f="verse"></p>
+    <div class="caps verse-src" data-f="verse_source"></div>
+  </div>
+  <div class="pg pg-tribute">
+    <p class="dear">Dear <span data-f="recipient_name"></span>,</p>
+    <p data-f="tribute"></p>
+    <p class="ital" style="color:var(--soft)">With love, <span data-f="group_name"></span></p>
+  </div>
+  <div class="p-head"><h2 class="display">Messages of Sympathy</h2></div>
+  <div id="pMsgs"></div>
+  <div class="pg pg-close">
+    <div class="ornament"><span></span></div>
+    <p class="script">With deepest sympathy</p>
+    <div class="caps">from</div>
+    <div class="group" data-f="group_name"></div>
+    <div class="ornament"><span></span></div>
+  </div>
+</div>
+
+<script type="module">
+/* Settings live in config.js (connection + defaults) and are set by the owner on admin.html. */
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+import { CONFIG, PALETTES, buildSettings, isConfigured, isPalette, cardLink, drawEmblem } from "./config.js";
+
+const $ = id => document.getElementById(id);
+
+function applySettings(saved) {
+  const S = buildSettings(saved, cardLink());
+  const preview = new URLSearchParams(location.search).get("palette");   // ?palette=sage to preview
+  const pal = isPalette(preview) ? preview : S.palette;
+  document.documentElement.dataset.palette = pal;
+  let st = $("pageBg");
+  if (!st) { st = document.createElement("style"); st.id = "pageBg"; document.head.append(st); }
+  st.textContent = "@page { background:" + PALETTES[pal].paper + "; }";
+  document.querySelector('meta[name="theme-color"]').content = PALETTES[pal].paper;
+
+  document.querySelectorAll("[data-f]").forEach(el => {
+    const v = String(S[el.dataset.f] ?? "");
+    el.textContent = v;
+    const off = (el.dataset.f === "dates" && S.show_dates === false);
+    const optional = ["dates", "relation", "verse", "verse_source", "sign_by"].includes(el.dataset.f);
+    const host = el.dataset.f === "sign_by" ? el.parentElement : el;
+    host.hidden = off || (optional && !v);
+  });
+  // Photo if uploaded; otherwise a laurel emblem with initials; nothing if switched off
+  document.querySelectorAll("[data-photo]").forEach(box => {
+    const src = String(S.photo_url || "");
+    const usePhoto = !!src && (/^https:\/\//.test(src) || /^[\w.\-\/]+$/.test(src));
+    box.hidden = S.show_photo === false;
+    const img = box.querySelector("img"), svg = box.querySelector(".emblem");
+    img.hidden = !usePhoto; svg.hidden = usePhoto;
+    if (usePhoto) {
+      img.onerror = () => { img.hidden = true; svg.hidden = false; drawEmblem(svg, S.deceased_name); };
+      img.src = src; img.alt = S.deceased_name;
+    } else drawEmblem(svg, S.deceased_name);
+  });
+  if (S.deceased_name) document.title = "In Memory of " + S.deceased_name;
+}
+applySettings();
+
+const list = $("msgs"), pList = $("pMsgs"), shown = new Map();   // id -> [screen el, print el]
+
+function makeMsg(m, cls, tag) {
+  const el = document.createElement(tag);
+  el.className = cls;
+  const p = document.createElement("p"); p.textContent = m.message;
+  const s = document.createElement("div"); s.className = "sig"; s.textContent = m.name;
+  el.append(p, s);
+  return el;
+}
+function updateCount() {
+  const n = shown.size;
+  $("total").textContent = n === 0 ? "" : n === 1 ? "1 message" : n + " messages";
+  $("empty").hidden = n > 0;
+}
+function addMsg(m, animate) {
+  if (!m || shown.has(m.id)) return;
+  const a = makeMsg(m, "msg" + (animate ? " new" : ""), "li");
+  const b = makeMsg(m, "p-msg", "div");
+  a.dataset.text = m.name.trim().toLowerCase() + "\u0000" + m.message.trim();
+  list.append(a); pList.append(b);
+  shown.set(m.id, [a, b]);
+  updateCount();
+}
+function removeMsg(id) {
+  const els = shown.get(id);
+  if (!els) return;
+  els.forEach(e => e.remove());
+  shown.delete(id);
+  updateCount();
+}
+
+$("message").addEventListener("input", e => { $("count").textContent = e.target.value.length; });
+$("pdf").addEventListener("click", () => window.print());
+
+if (!isConfigured()) {
+  $("setupNote").hidden = false;
+  $("submit").disabled = true;
+  updateCount();
+} else {
+  const db = createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
+
+  const { data: cfg } = await db.from("card_settings").select("*").eq("id", 1).maybeSingle();
+  if (cfg) applySettings(cfg);
+
+  async function load(animate) {
+    const { data, error } = await db.from("messages")
+      .select("id,name,message,created_at").order("created_at", { ascending: true }).limit(1000);
+    if (error) { $("status").textContent = "Could not load messages. Please refresh."; return; }
+    const ids = new Set(data.map(m => m.id));
+    for (const id of [...shown.keys()]) if (!ids.has(id)) removeMsg(id);   // removed by the owner
+    data.forEach(m => addMsg(m, animate));
+    updateCount();
+  }
+  await load(false);
+
+  // Live updates (Realtime), plus a gentle refresh every 30 seconds
+  db.channel("messages")
+    .on("postgres_changes", { event: "INSERT", schema: "public", table: "messages" }, p => addMsg(p.new, true))
+    .on("postgres_changes", { event: "DELETE", schema: "public", table: "messages" }, p => p.old && removeMsg(p.old.id))
+    .subscribe();
+  setInterval(() => load(true), 30000);
+
+  $("form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const name = $("name").value.trim(), message = $("message").value.trim();
+    if (!name || !message) { $("status").textContent = "Please add your name and a message."; return; }
+    const key = name.toLowerCase() + "\u0000" + message;
+    if ([...list.children].some(li => li.dataset.text === key)) { $("status").textContent = "This message is already on the card."; return; }
+
+    $("submit").disabled = true;
+    $("status").textContent = "Adding your message…";
+    const { error } = await db.from("messages").insert({ name, message });
+    if (error) {
+      $("status").textContent = "Something went wrong. Please try again.";
+      $("submit").disabled = false;
+      return;
+    }
+    $("message").value = ""; $("count").textContent = "0";
+    $("status").textContent = "Thank you. Your message has been added.";
+    await load(true);
+    const last = list.lastElementChild;
+    if (last) last.scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(() => { $("submit").disabled = false; }, 15000);
+  });
+}
+</script>
+</body>
+</html>
